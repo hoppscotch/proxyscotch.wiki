@@ -11,11 +11,11 @@ Once the certificate is marked as trusted, the proxy can operate over HTTPS on y
 
 ## How do I install the certificate?
 - [macOS](#macos)
-- Windows (TODO)
+- [Windows](#windows)
 - Linux (TODO)
 
 ### macOS
-1. When you open the Postwoman Proxy application for the first time, it will generate a certificate specifically for your machine. You will see the following dialog and a Finder window showing the directory with the Certificate installed:
+1. When you open the Postwoman Proxy application for the first time, it will generate a certificate specifically for your machine. You will see the following dialog and a Finder window showing the directory with the generated Certificate:
 ![Postwoman Installation Process Prompt](https://user-images.githubusercontent.com/43181178/70390270-32b59480-198f-11ea-9576-bcb0a3225d5d.png)
 
 2. Double click the file named `cert.pem`. It will open in Keychain Access.
@@ -32,5 +32,26 @@ Once the certificate is marked as trusted, the proxy can operate over HTTPS on y
 
 6. You can now close the opened Finder window and press 'OK' in the Postwoman Proxy dialog. You should now test the installation was successful by visiting [https://127.0.0.1:9159](https://127.0.0.1:9159) in the browser.
 ![Browser](https://user-images.githubusercontent.com/43181178/70390468-ee2af880-1990-11ea-99bb-852b4fa0906c.png)
+
+7. You have now (hopefully) installed the Postwoman certificate successfully... Happy debugging!
+
+### Windows
+1. When you open the Postwoman Proxy application for the first time, it will generate a certificate specifically for your machine. You will see the following dialog and a window showing the generated certificate:  
+![Certificate Installation Prompt](https://user-images.githubusercontent.com/43181178/71110051-72198780-21be-11ea-8a05-0ecce8ba8893.png)
+
+2. Click 'Install Certificate...', the Certificate Import Wizard will open. **Ensure that Local Machine is selected**, and then click Next.  
+![Certificate Import Wizard](https://user-images.githubusercontent.com/43181178/71110263-da686900-21be-11ea-9798-98f10905d007.png)
+
+3. Select 'Place all certificates in the following store' and then click 'Browse...'  
+![Certificate Store Selection: Browse](https://user-images.githubusercontent.com/43181178/71110404-1ef40480-21bf-11ea-9b70-b6f2684baf66.png)
+
+4. Select the 'Trusted Root Certification Authorities' store, and click OK.
+![Trusted Root Certification Authorities](https://user-images.githubusercontent.com/43181178/71110615-9033b780-21bf-11ea-88f4-de88f29eb310.png)
+
+5. Click 'Next' and then click 'Finish'.  
+![Click 'Next' and then click 'Finish'](https://user-images.githubusercontent.com/43181178/71110742-ca9d5480-21bf-11ea-8b8a-fa9c20300e8e.png)
+
+6. You can now close any confirmation dialogs and the certificate window and click 'OK' on the Postwoman dialog. You should now test the installation was successful by visiting [https://127.0.0.1:9159](https://127.0.0.1:9159) in the browser.
+![Browser](https://user-images.githubusercontent.com/43181178/71110947-35e72680-21c0-11ea-9641-11e9b8958b00.png)
 
 7. You have now (hopefully) installed the Postwoman certificate successfully... Happy debugging!
