@@ -1,6 +1,6 @@
 # Proxyscotch Privacy Policy
 
-Last Updated: 11/04/2021 (DD/MM/YYYY)
+Last updated: March 11, 2021
 
 This privacy policy applies to the Proxyscotch project hosted by Hoppscotch.
 
