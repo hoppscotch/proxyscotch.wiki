@@ -18,7 +18,7 @@ This project does not utilize cookies.
 
 ## Our legal basis for processing your data
 
-The legal basis for processing personal data in relation to site security is our legitimate interests, and the legitimate interests of our users, in ensuring the security and integrity of Apollo Software and its products.
+The legal basis for processing personal data in relation to site security is our legitimate interests, and the legitimate interests of our users, in ensuring the security and integrity of Hoppscotch and its products.
 
 The legal basis for processing data is your consent and to perform tasks in your interest.
 
@@ -73,7 +73,7 @@ Contact the Privacy Team if you:
 
 ## Privacy Team
 
-Please contact privacy [at] apollosoftware.xyz
+Please contact liyascthomas@gmail.com
 
 ## Changes to this policy
 We may change this privacy policy. In that case, the ‘last updated’ date at the bottom of this page will also change. Any changes to this privacy policy will apply to you and your data immediately.
