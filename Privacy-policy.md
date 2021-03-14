@@ -76,6 +76,6 @@ Contact the Privacy Team if you:
 Please contact liyascthomas@gmail.com
 
 ## Changes to this policy
-We may change this privacy policy. In that case, the ‘last updated’ date at the bottom of this page will also change. Any changes to this privacy policy will apply to you and your data immediately.
+We may change this privacy policy. In that case, the ‘last updated’ date at the top of this page will also change. Any changes to this privacy policy will apply to you and your data immediately.
 
 If these changes affect how your personal data is processed, Hoppscotch will take reasonable steps to let you know.
