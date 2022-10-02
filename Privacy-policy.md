@@ -73,7 +73,7 @@ Contact the Privacy Team if you:
 
 ## Privacy Team
 
-Please contact liyascthomas@gmail.com
+Please contact support@hoppscotch.io
 
 ## Changes to this policy
 We may change this privacy policy. In that case, the ‘last updated’ date at the top of this page will also change. Any changes to this privacy policy will apply to you and your data immediately.
